@@ -1,18 +1,19 @@
 [build-system]
-requires = ["setuptools>=61.0",  "setuptools-scm>=8"]
+requires = ["setuptools>=77",  "setuptools-scm>=8"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools_scm]
 
 [project]
-name = "PyMUST"
+name = "zmuss"
 authors = [
   {name="Damien Garcia", email="damien.garcia@creatis.insa-lyon.fr"},
   {name = "Gabriel Bernardino", email = "gabriel.bernardino@upf.edu"},
+  {name = "Zhixuan Chang", email = "chang_zhixuan@foxmail.com"},
 ]
-description = "Python port of the MUST toolbox for ultrasound signal processing and generation of simulated images"
+description = "Ultrasound propagation simulation in layered medium where reflection and refraction exists."
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.12"
 classifiers = [
     "Programming Language :: Python :: 3",
     "Operating System :: OS Independent",
@@ -22,10 +23,12 @@ dependencies = [
   "numpy",
   "scipy",
 ]
-dynamic = ["license", "version"]
+license = "LGPL-2.1-only"
+license-files = ["LICENSE"]
+dynamic = ["version"]
 
 [project.urls]
 Homepage = "https://www.biomecardio.com/MUST"
-Repository = "https://github.com/creatis-ULTIM/PyMUST"
-Issues = "https://github.com/creatis-ULTIM/PyMUST/issues"
+Repository = "https://github.com/ZhixuanChang/MUSS"
+Issues = "https://github.com/ZhixuanChang/MUSS/issues"
 

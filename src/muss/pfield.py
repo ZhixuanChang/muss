@@ -76,7 +76,7 @@ def pfield(x: np.ndarray, y: np.ndarray, z: np.ndarray, delaysTX: np.ndarray, pa
 #   (see ADVANCED OPTIONS below).
 #   ---
 #
-#   PARAM is a structure (defined in pymust.utils) that contains the following fields:
+#   PARAM is a structure (defined in muss.utils) that contains the following fields:
 #   -------------------------------------------------------
 #       *** TRANSDUCER PROPERTIES ***
 #   1)  PARAM.fc: central frequency (in Hz, REQUIRED)

@@ -1,6 +1,6 @@
 # MUSS
 
-Marine UltraSonic Simulator (MUSS) is designed for marine acoustic imaging simulation.
+Multi-mode UltraSonic Simulator (MUSS) is designed for simulating acoustic benavior in layered medium, where ultrasound will reflect and refract on the boundaries.
 
 ## Acknowledgements
 This repo is forked from [PyMUST](https://github.com/creatis-ULTIM/PyMUST).

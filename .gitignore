@@ -1,5 +1,5 @@
 *.pyc
-src/pymust.egg-info/*
+src/*.egg-info/*
 .DS_Store
 */.DS_Store
 *.lprof
@@ -7,3 +7,4 @@ src/pymust.egg-info/*
 *.gif
 /tutorials/ExportedNB
 /tutorials/slides
+.venv
